@@ -1,6 +1,6 @@
 {% set name = "asyncssh" %}
-{% set version = "2.24.1" %}
-{% set sha256 = "efcd36e9b35f79873535b06444a7c9b0a3c61d97081b208c7fdd3fd8a40f1eca" %}
+{% set version = "2.25.0" %}
+{% set sha256 = "361d3021960ad426a9fca3d2f07d3afbced6f4aa7d29f3c8148ac829a4fdb789" %}
 
 package:
   name: {{ name }}
