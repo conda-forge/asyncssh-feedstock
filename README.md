@@ -5,7 +5,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/asyncssh-feedst
 
 Home: https://github.com/ronf/asyncssh
 
-Package license: EPL-1.0
+Package license: EPL-2.0 OR GPL-2.0-or-later
 
 Summary: AsyncSSH: Asynchronous SSHv2 client and server library
 
