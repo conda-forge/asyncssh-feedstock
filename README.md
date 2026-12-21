@@ -188,5 +188,6 @@ Feedstock Maintainers
 =====================
 
 * [@apmorton](https://github.com/apmorton/)
+* [@jsmolic](https://github.com/jsmolic/)
 * [@vamega](https://github.com/vamega/)
 
