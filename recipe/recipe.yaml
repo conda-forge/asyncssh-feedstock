@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.24.2"
+  version: "2.25.0"
 
 package:
   name: asyncssh
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/asyncssh/asyncssh-${{ version }}.tar.gz
-  sha256: d55e313d66717a697d940f55adf5eeef7d740b4b7d177fe004212ee98e337bef
+  sha256: 361d3021960ad426a9fca3d2f07d3afbced6f4aa7d29f3c8148ac829a4fdb789
 
 build:
   number: 0
