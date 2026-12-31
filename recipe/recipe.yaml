@@ -50,7 +50,8 @@ tests:
         - tests/
         - tox.ini
     script:
-      - pytest -vv tests
+      # test requires sntrup761 from liboqs, which is not packaged in conda-forge
+      - pytest -vv tests --deselect tests/test_connection_auth.py::_TestGSSAuth::test_gss_kex_explicit_order
 
 about:
   homepage: https://github.com/ronf/asyncssh
